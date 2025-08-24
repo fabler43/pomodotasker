@@ -1,0 +1,158 @@
+/* General Body Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.app-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #4a4a4a;
+}
+
+/* Common button style */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Task Creation Section */
+#task-creation {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+#task-creation h2 {
+    margin-top: 0;
+}
+
+#task-name {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+/* Tasks List */
+#tasks-list {
+    list-style: none;
+    padding: 0;
+}
+
+#tasks-list li {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#tasks-list li:hover {
+    background: #f0f0f0;
+}
+
+/* Task Detail View */
+#task-detail-container {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fdfdfd;
+}
+
+#back-to-list-btn {
+    margin-bottom: 20px;
+    background-color: #6c757d;
+}
+
+#back-to-list-btn:hover {
+    background-color: #5a6268;
+}
+
+.timer-controls {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+#start-stop-btn {
+    width: 80px;
+}
+
+#start-stop-btn.running {
+    background-color: #dc3545; /* Red for "Stop" */
+}
+
+#start-stop-btn.running:hover {
+    background-color: #c82333;
+}
+
+#current-timer {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-left: 20px;
+    color: #007bff;
+}
+
+#time-log-list {
+    list-style: none;
+    padding: 0;
+}
+
+#time-log-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none;
+}
+
+/* Desktop Styles */
+@media (min-width: 768px) {
+    #task-creation {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #task-name {
+        flex-grow: 1;
+        margin-bottom: 0;
+        margin-right: 10px;
+    }
+}

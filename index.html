@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учёт времени</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Трекер задач</h1>
+        </header>
+
+        <main>
+            <section id="task-creation">
+                <h2>Новая задача</h2>
+                <input type="text" id="task-name" placeholder="Название задачи">
+                <button id="add-task-btn">Добавить задачу</button>
+            </section>
+
+            <section id="tasks-list-container">
+                <h2>Мои задачи</h2>
+                <ul id="tasks-list">
+                    <!-- Задачи будут добавляться сюда -->
+                </ul>
+            </section>
+
+            <section id="task-detail-container" class="hidden">
+                <button id="back-to-list-btn">&larr; Назад к списку</button>
+                <h2 id="detail-task-name"></h2>
+                <p>Общее время: <span id="total-time">00:00:00</span></p>
+
+                <div class="timer-controls">
+                    <button id="start-stop-btn">Старт</button>
+                    <span id="current-timer">00:00:00</span>
+                </div>
+
+                <h3>История времени</h3>
+                <ul id="time-log-list">
+                    <!-- Записи времени будут здесь -->
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
